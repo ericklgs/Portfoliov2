@@ -48,8 +48,8 @@ window.translations = {
           description:
             "Segunda versión de mi portafolio personal.",
           tags: ["Javascript", "CSS", "React"],
-          url: "https://portfoliov2-rho-ashy.vercel.app/",
-          github: "https://github.com/ericklgs/Personal-portfolio",
+          url: "https://portfoliov2-g97z.vercel.app/",
+          github: "https://github.com/ericklgs/Portfoliov2",
         },
         {
           name: "Portfolio V1",
@@ -150,8 +150,8 @@ window.translations = {
           description:
             "Second version of my personal portfolio.",
           tags: ["Javascript", "CSS", "React"],
-          url: "https://portfoliov2-rho-ashy.vercel.app/",
-          github: "https://github.com/ericklgs/Personal-portfolio",
+          url: "https://portfoliov2-g97z.vercel.app/",
+          github: "https://github.com/ericklgs/Portfoliov2",
         },
         {
           name: "Portfolio V1",
