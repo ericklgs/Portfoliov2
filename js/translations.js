@@ -49,7 +49,7 @@ window.translations = {
             "Segunda versión de mi portafolio personal.",
           tags: ["Javascript", "CSS", "React"],
           url: "https://portfoliov2-rho-ashy.vercel.app/",
-          github: "https://github.com/ericklgs/Portfoliov2/",
+          github: "https://github.com/ericklgs/Personal-portfolio",
         },
         {
           name: "Portfolio V1",
@@ -151,7 +151,7 @@ window.translations = {
             "Second version of my personal portfolio.",
           tags: ["Javascript", "CSS", "React"],
           url: "https://portfoliov2-rho-ashy.vercel.app/",
-          github: "https://github.com/ericklgs/Portfoliov2/",
+          github: "https://github.com/ericklgs/Personal-portfolio",
         },
         {
           name: "Portfolio V1",
